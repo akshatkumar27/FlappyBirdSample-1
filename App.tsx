@@ -140,7 +140,7 @@ export default function App() {
 
           {gameOver && (
             <View style={styles.overlay}>
-              <Text style={styles.gameOver}>Game Over</Text>
+              <Text style={styles.gameOver}>Game Over, try again</Text>
               <Text style={styles.hint}>Tap to restart</Text>
             </View>
           )}
